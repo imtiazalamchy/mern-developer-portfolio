@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --spacing-myContainer: 1320px;
+  --font-primary: "Space Grotesk", sans-serif; 
+  --font-secondary: "Inter", sans-serif; 
+  --font-accent: "JetBrains Mono", sans-serif; 
+}
